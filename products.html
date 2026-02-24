@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse our collection of summer bags and floating trays">
+    <title>Products - eSEAntials</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="announcement-banner">
+        🏖️ Coming Soon! Stay tuned for our official launch 🏖️
+    </div>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">eSEAntials</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cart.html" class="cart-link">
+                        Cart <span class="cart-badge" id="cart-count">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <div class="coming-soon-badge">Preview - Coming Soon</div>
+                <h1>Our Products</h1>
+                <p class="stay-tuned">Products shown are previews. Official launch coming soon!</p>
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Search products...">
+                </div>
+            </div>
+        </section>
+
+        <section class="products-section">
+            <div class="container">
+                <div class="category-filters">
+                    <button class="category-btn active" data-category="all">All</button>
+                    <button class="category-btn" data-category="floating-tray">Floating Trays</button>
+                    <button class="category-btn" data-category="summer-bag">Summer Bags</button>
+                    <button class="category-btn" data-category="accessories">Accessories</button>
+                </div>
+                <div id="products-container" class="products-grid"></div>
+                <div id="no-results" class="no-results" style="display: none;">
+                    <p>No products found. <a href="products.html">Browse all products</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>eSEAntials</h3>
+                    <p>Premium summer essentials for beach lovers</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: hello@eseantials.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 eSEAntials.com - All rights reserved</p>
+        </div>
+    </footer>
+
+    <div id="image-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modal-image" alt="Product image">
+    </div>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

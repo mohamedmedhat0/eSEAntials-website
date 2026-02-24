@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Order confirmation">
+    <title>Order Confirmed - eSEAntials</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="index.html" class="logo">eSEAntials</a>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cart.html" class="cart-link">
+                        Cart <span class="cart-badge" id="cart-count">0</span>
+                    </a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="success-section">
+            <div class="container">
+                <div class="success-content">
+                    <div class="success-icon">✓</div>
+                    <h1>Order Confirmed!</h1>
+                    <p class="success-message">Thank you for your purchase. Your order has been received.</p>
+                    
+                    <div class="order-details">
+                        <h2>Order Details</h2>
+                        <p><strong>Order Number:</strong> <span id="order-number"></span></p>
+                        <p><strong>Estimated Delivery:</strong> <span id="estimated-delivery"></span></p>
+                        <p class="email-notice">A confirmation email has been sent to your email address.</p>
+                    </div>
+
+                    <div class="order-summary">
+                        <h3>Order Summary</h3>
+                        <div id="order-items"></div>
+                        <div class="order-total">
+                            <span>Total:</span>
+                            <span id="order-total"></span>
+                        </div>
+                    </div>
+
+                    <div class="shipping-info">
+                        <h3>Shipping Address</h3>
+                        <div id="shipping-address"></div>
+                    </div>
+
+                    <div class="success-actions">
+                        <a href="products.html" class="btn btn-primary">Continue Shopping</a>
+                        <a href="index.html" class="btn btn-secondary">Back to Home</a>
+                    </div>
+
+                    <div class="contact-support">
+                        <p>Questions about your order? Contact us at <a href="mailto:support@eseantials.com">support@eseantials.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>eSEAntials</h3>
+                    <p>Premium summer essentials for beach lovers</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>Email: hello@eseantials.com</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                    </div>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 eSEAntials.com - All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/success.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
